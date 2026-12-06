@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dmytro Skryzhevskyi - Senior C# &amp; .NET Software Engineer and Systems Architect</title>
-  <meta name="description" content="Personal website of Dmytro Skryzhevskyi, a Senior C# and .NET Software Engineer and Systems Architect with over 24 years of experience designing resilient enterprise backend systems, high-throughput ETL pipelines, and modernized software platforms." />
+  <meta name="description" content="Personal website of Dmytro Skryzhevskyi, a Senior C# and .NET Software Engineer and Systems Architect with 10+ years of experience designing resilient enterprise backend systems, high-throughput ETL pipelines, and modernized software platforms." />
   <link rel="canonical" href="https://skryzhevskyi.com/" />
 
   <!-- OpenGraph Metadata -->
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Dmytro Skryzhevskyi - Senior C# &amp; .NET Software Engineer and Systems Architect" />
-  <meta property="og:description" content="Personal website of Dmytro Skryzhevskyi, a Senior C# and .NET Software Engineer and Systems Architect with over 24 years of experience designing resilient enterprise backend systems, high-throughput ETL pipelines, and modernized software platforms." />
+  <meta property="og:description" content="Personal website of Dmytro Skryzhevskyi, a Senior C# and .NET Software Engineer and Systems Architect with 10+ years of experience designing resilient enterprise backend systems, high-throughput ETL pipelines, and modernized software platforms." />
   <meta property="og:url" content="https://skryzhevskyi.com/" />
   <meta property="og:site_name" content="skryzhevskyi.com" />
   <meta property="og:image" content="https://skryzhevskyi.com/portrait.webp" />
@@ -22,42 +22,76 @@
   <!-- Twitter Card Metadata -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Dmytro Skryzhevskyi - Senior C# &amp; .NET Software Engineer and Systems Architect" />
-  <meta name="twitter:description" content="Personal website of Dmytro Skryzhevskyi, a Senior C# and .NET Software Engineer and Systems Architect with over 24 years of experience designing resilient enterprise backend systems and high-throughput ETL pipelines." />
+  <meta name="twitter:description" content="Personal website of Dmytro Skryzhevskyi, a Senior C# and .NET Software Engineer and Systems Architect with 10+ years of experience designing resilient enterprise backend systems and high-throughput ETL pipelines." />
   <meta name="twitter:image" content="https://skryzhevskyi.com/portrait.webp" />
   <meta name="twitter:image:alt" content="Dmytro Skryzhevskyi" />
 
-  <!-- Schema.org Structured Data (Person) -->
+  <!-- Schema.org Structured Data (WebSite, ProfilePage & Person) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://skryzhevskyi.com/#person",
-      "name": "Dmytro Skryzhevskyi",
-      "givenName": "Dmytro",
-      "familyName": "Skryzhevskyi",
-      "jobTitle": "Senior C# & .NET Software Engineer and Systems Architect",
-      "description": "Senior C# and .NET Software Engineer and Systems Architect with over 24 years of experience designing resilient enterprise backend systems, high-throughput ETL pipelines, and modernized software platforms.",
-      "url": "https://skryzhevskyi.com/",
-      "mainEntityOfPage": "https://skryzhevskyi.com/",
-      "image": "https://skryzhevskyi.com/portrait.webp",
-      "email": "mailto:dskrizhewsky@gmail.com",
-      "sameAs": [
-        "https://skrz.pro",
-        "https://github.com/dskryzhevskyi",
-        "https://www.linkedin.com/in/dskryzhevskyi/",
-        "https://x.com/dskryzhevskyi"
-      ],
-      "knowsAbout": [
-        "C#",
-        ".NET",
-        "ASP.NET Core",
-        "Systems Architecture",
-        "Distributed Systems",
-        "Backend Architecture",
-        "Resilient .NET Platforms",
-        "Developer Tooling",
-        "SQL Server",
-        "PostgreSQL"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://skryzhevskyi.com/#website",
+          "url": "https://skryzhevskyi.com/",
+          "name": "Dmytro Skryzhevskyi",
+          "publisher": {
+            "@id": "https://skryzhevskyi.com/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://skryzhevskyi.com/#webpage",
+          "url": "https://skryzhevskyi.com/",
+          "name": "Dmytro Skryzhevskyi - Senior C# & .NET Software Engineer and Systems Architect",
+          "isPartOf": {
+            "@id": "https://skryzhevskyi.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://skryzhevskyi.com/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://skryzhevskyi.com/#person",
+          "name": "Dmytro Skryzhevskyi",
+          "givenName": "Dmytro",
+          "familyName": "Skryzhevskyi",
+          "alternateName": [
+            "Дмитро Скрижевський",
+            "Дмитрий Скрижевский",
+            "Dmitri Skrijevski"
+          ],
+          "jobTitle": "Senior C# & .NET Software Engineer and Systems Architect",
+          "description": "Senior C# and .NET Software Engineer and Systems Architect with 10+ years of experience designing resilient enterprise backend systems, high-throughput ETL pipelines, and modernized software platforms.",
+          "url": "https://skryzhevskyi.com/",
+          "mainEntityOfPage": {
+            "@id": "https://skryzhevskyi.com/#webpage"
+          },
+          "image": "https://skryzhevskyi.com/portrait.webp",
+          "email": "dskrizhewsky@gmail.com",
+          "sameAs": [
+            "https://skrz.pro/",
+            "https://github.com/dskryzhevskyi",
+            "https://www.linkedin.com/in/dskryzhevskyi/",
+            "https://x.com/dskryzhevskyi",
+            "https://dou.ua/users/dmytro-skryzhevskyi/",
+            "https://stackoverflow.com/users/21795303/dmytro"
+          ],
+          "knowsAbout": [
+            "C#",
+            ".NET",
+            "ASP.NET Core",
+            "Systems Architecture",
+            "Distributed Systems",
+            "Backend Architecture",
+            "ETL Pipelines",
+            "Resilient .NET Platforms",
+            "Developer Tooling",
+            "SQL Server"
+          ]
+        }
       ]
     }
   </script>
@@ -788,7 +822,7 @@
     <div class="container">
       <h2 id="about-heading">About</h2>
       <p>
-        For more than twenty-four years, I have designed, built, and stewarded software systems meant to endure. Working primarily across the C# and .NET ecosystem, my background spans commercial desktop platforms, automotive management systems, distributed backend services, and high-throughput automated data pipelines.
+        For more than ten years, I have designed, built, and stewarded software systems meant to endure. Working primarily across the C# and .NET ecosystem, my background spans commercial desktop platforms, business management systems, distributed backend services, and high-throughput automated data pipelines.
       </p>
       <p>
         Throughout my career, I have worked within engineering teams to solve complex architectural challenges. My experience centers on working with mission-critical codebases to untangle performance bottlenecks, modernize legacy platforms without disrupting daily operations, and ensure steady, predictable reliability.
