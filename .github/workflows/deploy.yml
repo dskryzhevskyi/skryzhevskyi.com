@@ -1,0 +1,6 @@
+- name: Upload index.html and portrait.webp
+    run: |
+      rsync -az \
+        -e "ssh -p ${{ secrets.HETZNER_SSH_PORT }} -i ~/.ssh/id_ed25519" \
+        ./index.html ./portrait.webp \
+        "${{ secrets.HETZNER_USER }}@${{ secrets.HETZNER_HOST }}:/root/skryzhevskyi.com/"
