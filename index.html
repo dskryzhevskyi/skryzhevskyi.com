@@ -3,16 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dmytro Skryzhevskyi · Senior C# and .NET Software Engineer</title>
+
+  <title>Dmytro Skryzhevskyi · Senior C# and .NET Engineer</title>
+
   <meta name="author" content="Dmytro Skryzhevskyi" />
-  <meta name="description" content="Dmytro Skryzhevskyi — Senior C# and .NET Software Engineer specializing in legacy modernization, distributed systems, ETL pipelines, and API integrations." />
+  <meta name="description" content="Dmytro Skryzhevskyi — Senior C# and .NET Engineer. I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines." />
+
   <link rel="canonical" href="https://skryzhevskyi.com/" />
 
   <!-- OpenGraph Metadata -->
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Software Engineer" />
-  <meta property="og:description" content="Senior C# and .NET Software Engineer specializing in legacy modernization, distributed systems, ETL pipelines, and API integrations." />
+  <meta property="og:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Engineer" />
+  <meta property="og:description" content="I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines." />
   <meta property="og:url" content="https://skryzhevskyi.com/" />
   <meta property="og:site_name" content="skryzhevskyi.com" />
   <meta property="og:image" content="https://skryzhevskyi.com/portrait.webp?v=2" />
@@ -22,12 +25,12 @@
 
   <!-- Twitter Card Metadata -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Software Engineer" />
-  <meta name="twitter:description" content="Senior C# and .NET Software Engineer specializing in legacy modernization, distributed systems, ETL pipelines, and API integrations." />
+  <meta name="twitter:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Engineer" />
+  <meta name="twitter:description" content="I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines." />
   <meta name="twitter:image" content="https://skryzhevskyi.com/portrait.webp?v=2" />
   <meta name="twitter:image:alt" content="Dmytro Skryzhevskyi" />
 
-  <!-- Schema.org Structured Data (WebSite, ProfilePage & Person) -->
+  <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -45,7 +48,7 @@
           "@type": "ProfilePage",
           "@id": "https://skryzhevskyi.com/#webpage",
           "url": "https://skryzhevskyi.com/",
-          "name": "Dmytro Skryzhevskyi · Senior C# and .NET Software Engineer",
+          "name": "Dmytro Skryzhevskyi · Senior C# and .NET Engineer",
           "isPartOf": {
             "@id": "https://skryzhevskyi.com/#website"
           },
@@ -64,8 +67,8 @@
             "Дмитрий Скрижевский",
             "Dmitri Skrijevski"
           ],
-          "jobTitle": "Senior C# and .NET Software Engineer",
-          "description": "Senior C# and .NET Software Engineer specializing in legacy modernization, distributed systems, ETL pipelines, and API integrations.",
+          "jobTitle": "Senior C# and .NET Engineer",
+          "description": "I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines.",
           "url": "https://skryzhevskyi.com/",
           "mainEntityOfPage": {
             "@id": "https://skryzhevskyi.com/#webpage"
@@ -116,7 +119,8 @@
             ".NET",
             ".NET Framework",
             "ASP.NET Core",
-            "Legacy Modernization",
+            "Software Modernization",
+            "Performance Engineering",
             "Distributed Systems",
             "ETL",
             "REST API",
@@ -131,9 +135,8 @@
   </script>
 
   <style>
-    /* ==========================================================================
-       Self-Hosted Typography (GDPR and DSGVO Compliant, Zero External Requests)
-       ========================================================================== */
+    /* Self-hosted typography */
+
     @font-face {
       font-family: 'Inter';
       font-style: normal;
@@ -182,11 +185,11 @@
       src: url('/fonts/newsreader-400-italic.woff2') format('woff2');
     }
 
-    /* ==========================================================================
-       Design Tokens: Fixed Graphite Dark Palette, Typography & 6-Module Grid
-       ========================================================================== */
+    /* Design tokens */
+
     :root {
       color-scheme: dark;
+
       --bg: #22252A;
       --surface: #292D34;
       --border: #343942;
@@ -201,23 +204,24 @@
       --accent-text-on-btn: #22252A;
 
       --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont,
+      'Segoe UI', Roboto, sans-serif;
 
-      /* Modular Grid & Spacing Scale (base unit: 0.5rem / 8px) */
       --measure: 860px;
       --grid-gutter: 1.5rem;
+
       --space-xs: 0.5rem;
       --space-sm: 1rem;
       --space-md: 1.5rem;
       --space-lg: 2.5rem;
       --space-section: 3.25rem;
+
       --radius-sm: 6px;
       --radius-portrait: 14px;
     }
 
-    /* ==========================================================================
-       Base Reset and Editorial Typography
-       ========================================================================== */
+    /* Base styles */
+
     *,
     *::before,
     *::after {
@@ -255,7 +259,6 @@
       color: var(--accent-text);
     }
 
-    /* Inline Content Links */
     .inline-link {
       color: var(--accent-text);
       text-decoration: none;
@@ -269,7 +272,6 @@
       border-color: var(--accent-hover);
     }
 
-    /* Accessible Skip Link */
     .skip-link {
       position: absolute;
       left: -9999px;
@@ -288,7 +290,6 @@
       left: 1rem;
     }
 
-    /* Centered Editorial Container */
     .container {
       width: 100%;
       max-width: var(--measure);
@@ -296,9 +297,8 @@
       padding-inline: var(--space-md);
     }
 
-    /* ==========================================================================
-       Editorial Masthead Header (Resilient Grid: Expands Cleanly Without Photo)
-       ========================================================================== */
+    /* Header */
+
     .site-header {
       padding-top: 3.75rem;
       padding-bottom: 2.25rem;
@@ -367,9 +367,8 @@
       text-wrap: balance;
     }
 
-    /* ==========================================================================
-       Top Contact and Social Links Card (Clean 2-Column Layout, No Mid-Word Breaks)
-       ========================================================================== */
+    /* Contact links */
+
     .header-contacts {
       font-style: normal;
       margin-top: 2rem;
@@ -443,6 +442,8 @@
       border-color: var(--accent-hover);
     }
 
+    /* Navigation */
+
     .site-nav {
       display: flex;
       flex-wrap: wrap;
@@ -469,9 +470,8 @@
       border-color: var(--accent-text);
     }
 
-    /* ==========================================================================
-       Main Editorial Sections: 6-Module Grid (2+4 Editorial Split on Desktop)
-       ========================================================================== */
+    /* Main sections */
+
     main {
       padding-bottom: 3rem;
     }
@@ -536,9 +536,8 @@
       margin-bottom: 0;
     }
 
-    /* ==========================================================================
-       Core Expertise: Hairline-Separated Editorial Articles
-       ========================================================================== */
+    /* Areas of expertise */
+
     .focus-item {
       padding-block: 1.25rem;
     }
@@ -561,9 +560,8 @@
       line-height: 1.54;
     }
 
-    /* ==========================================================================
-       Engineering Principles List (Hanging Indent)
-       ========================================================================== */
+    /* Engineering principles */
+
     .principles-list {
       list-style: none;
       margin: 0;
@@ -597,9 +595,8 @@
       font-weight: 600;
     }
 
-    /* ==========================================================================
-       Editorial Footer Colophon
-       ========================================================================== */
+    /* Footer */
+
     .site-footer {
       border-top: 1px solid var(--border);
       padding-block: 2rem;
@@ -634,9 +631,8 @@
       border-color: var(--accent-hover);
     }
 
-    /* ==========================================================================
-       Responsive Refinements (Collapse 2+4 Grid to Linear Single Column)
-       ========================================================================== */
+    /* Responsive layout */
+
     @media (max-width: 720px) {
       .editorial-grid {
         grid-template-columns: 1fr;
@@ -695,9 +691,8 @@
       }
     }
 
-    /* ==========================================================================
-       Print & PDF Export Stylesheet (A4 Portrait, 16mm Margins, Linear ATS-Safe Flow)
-       ========================================================================== */
+    /* Print and PDF export */
+
     @page {
       size: A4 portrait;
       margin: 16mm;
@@ -781,7 +776,6 @@
         margin-bottom: 0;
       }
 
-      /* Linear inline label: value pairs prevent column interleaving in PDF text extraction */
       .header-contacts {
         margin-top: 4mm;
         padding: 3mm 4mm;
@@ -834,7 +828,6 @@
         padding-block: 5mm;
       }
 
-      /* Strict linear single-column flow for reliable PDF/ATS text extraction */
       .editorial-grid {
         display: block;
       }
@@ -902,18 +895,31 @@
     }
   </style>
 </head>
-<body>
-<a href="#main-content" class="skip-link">Skip to content</a>
 
-<!-- Editorial Masthead Header -->
+<body>
+
+<a href="#main-content" class="skip-link">
+  Skip to content
+</a>
+
 <header class="site-header">
   <div class="container">
+
     <div class="hero-layout">
+
       <div class="hero-copy">
         <h1>Dmytro Skryzhevskyi</h1>
-        <p class="header-role">Senior C#&nbsp;and&nbsp;.NET Software Engineer</p>
-        <p class="header-subtitle">Legacy Modernization · Distributed Systems · ETL Pipelines · API Integrations</p>
+
+        <p class="header-role">
+          Senior C#&nbsp;&amp;&nbsp;.NET Engineer
+        </p>
+
+        <p class="header-subtitle">
+          I build backend services and connect the systems
+          businesses use every day.
+        </p>
       </div>
+
       <figure class="hero-portrait">
         <img
                 src="portrait.webp?v=2"
@@ -924,162 +930,287 @@
                 onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 188 188%22%3E%3Crect width=%22188%22 height=%22188%22 fill=%22none%22/%3E%3Ccircle cx=%2294%22 cy=%2294%22 r=%2270%22 fill=%22none%22 stroke=%22%23E28B4F%22 stroke-opacity=%220.28%22 stroke-width=%221.5%22/%3E%3Ctext x=%2294%22 y=%22108%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2244%22 letter-spacing=%222%22 fill=%22%23E28B4F%22%3EDS%3C/text%3E%3C/svg%3E';"
         />
       </figure>
+
     </div>
 
-    <!-- Primary Contact and Social Links -->
+    <!-- Contact and social links -->
+
     <address class="header-contacts" aria-label="Contact and social links">
       <div class="contact-links-grid">
+
         <a href="mailto:dskrizhewsky@gmail.com" class="contact-item">
-            <span class="contact-item-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
-                <path d="M3 7l9 6 9-6"></path>
-              </svg>
-            </span>
+          <span class="contact-item-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.75" stroke-linecap="round"
+                 stroke-linejoin="round" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M3 7l9 6 9-6"></path>
+            </svg>
+          </span>
+
           <span class="contact-item-text">
-              <span class="contact-item-label">Direct Email</span>
-              <span class="contact-item-value">dskrizhewsky@gmail.com</span>
+            <span class="contact-item-label">Email</span>
+            <span class="contact-item-value">
+              dskrizhewsky@gmail.com
             </span>
+          </span>
         </a>
 
-        <a href="https://github.com/dskryzhevskyi" class="contact-item" rel="me noopener noreferrer">
-            <span class="contact-item-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" focusable="false">
-                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
-              </svg>
-            </span>
+        <a href="https://github.com/dskryzhevskyi"
+           class="contact-item"
+           rel="me noopener noreferrer">
+          <span class="contact-item-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24"
+                 fill="currentColor" focusable="false">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+          </span>
+
           <span class="contact-item-text">
-              <span class="contact-item-label">Code &amp; PoCs</span>
-              <span class="contact-item-value">github.com/dskryzhevskyi</span>
+            <span class="contact-item-label">GitHub</span>
+            <span class="contact-item-value">
+              github.com/dskryzhevskyi
             </span>
+          </span>
         </a>
 
-        <a href="https://skrz.pro" class="contact-item" rel="me noopener noreferrer">
-            <span class="contact-item-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                <path d="M8 9h8M8 13h8M8 17h5"></path>
-              </svg>
-            </span>
+        <a href="https://skrz.pro"
+           class="contact-item"
+           rel="me noopener noreferrer">
+          <span class="contact-item-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.75" stroke-linecap="round"
+                 stroke-linejoin="round" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <path d="M8 9h8M8 13h8M8 17h5"></path>
+            </svg>
+          </span>
+
           <span class="contact-item-text">
-              <span class="contact-item-label">Engineering Notes</span>
-              <span class="contact-item-value">skrz.pro</span>
-            </span>
+            <span class="contact-item-label">Blog</span>
+            <span class="contact-item-value">skrz.pro</span>
+          </span>
         </a>
 
-        <a href="https://www.linkedin.com/in/dskryzhevskyi/" class="contact-item" rel="me noopener noreferrer">
-            <span class="contact-item-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
-                <path d="M8 11v5M8 8v.01M12 16v-3.5a2 2 0 0 1 4 0V16"></path>
-              </svg>
-            </span>
+        <a href="https://www.linkedin.com/in/dskryzhevskyi/"
+           class="contact-item"
+           rel="me noopener noreferrer">
+          <span class="contact-item-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.75" stroke-linecap="round"
+                 stroke-linejoin="round" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <path d="M8 11v5M8 8v.01M12 16v-3.5a2 2 0 0 1 4 0V16"></path>
+            </svg>
+          </span>
+
           <span class="contact-item-text">
-              <span class="contact-item-label">LinkedIn</span>
-              <span class="contact-item-value">linkedin.com/in/dskryzhevskyi</span>
+            <span class="contact-item-label">LinkedIn</span>
+            <span class="contact-item-value">
+              linkedin.com/in/dskryzhevskyi
             </span>
+          </span>
         </a>
 
-        <a href="https://x.com/dskryzhevskyi" class="contact-item" rel="me noopener noreferrer">
-            <span class="contact-item-icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" focusable="false">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
-              </svg>
-            </span>
+        <a href="https://x.com/dskryzhevskyi"
+           class="contact-item"
+           rel="me noopener noreferrer">
+          <span class="contact-item-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24"
+                 fill="currentColor" focusable="false">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+            </svg>
+          </span>
+
           <span class="contact-item-text">
-              <span class="contact-item-label">X</span>
-              <span class="contact-item-value">x.com/dskryzhevskyi</span>
+            <span class="contact-item-label">X</span>
+            <span class="contact-item-value">
+              x.com/dskryzhevskyi
             </span>
+          </span>
         </a>
+
       </div>
     </address>
 
     <nav class="site-nav" aria-label="Primary Navigation">
-      <a href="#about">Profile</a>
-      <a href="#focus">Core Expertise</a>
-      <a href="#philosophy">How I Work</a>
+      <a href="#about">About me</a>
+      <a href="#focus">What I work on</a>
+      <a href="#philosophy">How I work</a>
     </nav>
+
   </div>
 </header>
 
 <main id="main-content">
-  <!-- Profile Section -->
+
+  <!-- About me -->
+
   <section id="about" aria-labelledby="about-heading">
     <div class="container editorial-grid">
-      <h2 id="about-heading">Profile</h2>
+
+      <h2 id="about-heading">About me</h2>
+
       <div class="editorial-body">
+
         <p>
-          I stabilize, modernize, and extend production C#&nbsp;and&nbsp;.NET systems for engineering teams and B2B clients—focusing on legacy codebases, distributed backends, ETL pipelines, and third-party API integrations.
+          Hi, I’m Dmytro. I write C# and love figuring out how
+          things work under the hood. Sometimes that means looking
+          at the machine code the .NET runtime generates. Other
+          times it means following a single transaction through
+          several services to see where it gets stuck.
         </p>
+
         <p>
-          My work centers on stepping into existing systems to isolate database access and mutable state, build fault-tolerant data ingestion and synchronization workflows, and resolve SQL and memory bottlenecks without disrupting daily operations.
+          Why does a job that runs in minutes on my machine take
+          hours in production? I like the detective work, especially
+          when the fix turns out to be a small change in how the
+          code reads or moves data.
         </p>
+
         <p>
-          Public code samples, architectural notes, and technical essays are available on <a href="https://github.com/dskryzhevskyi" class="inline-link" rel="me noopener noreferrer">GitHub</a> and <a href="https://skrz.pro" class="inline-link" rel="me noopener noreferrer">skrz.pro</a>.
+          I share projects and experiments on
+          <a href="https://github.com/dskryzhevskyi"
+             class="inline-link"
+             rel="me noopener noreferrer">GitHub</a>
+          and write about what I learn on
+          <a href="https://skrz.pro"
+             class="inline-link"
+             rel="me noopener noreferrer">my blog</a>.
         </p>
+
       </div>
     </div>
   </section>
 
-  <!-- Core Expertise Section -->
+  <!-- What I work on -->
+
   <section id="focus" aria-labelledby="focus-heading">
     <div class="container editorial-grid">
-      <h2 id="focus-heading">Core Expertise</h2>
+
+      <h2 id="focus-heading">What I work on</h2>
+
       <div class="editorial-body focus-list">
+
         <article class="focus-item">
-          <h3>Legacy Modernization (.NET&nbsp;Framework to Modern .NET)</h3>
+
+          <h3>Backend development and modernization</h3>
+
           <p>
-            Decompose monolithic, desktop, and legacy .NET&nbsp;Framework codebases into maintainable .NET services by isolating database access and mutable state behind explicit boundaries, avoiding high-risk rewrites.
+            I build distributed systems in C# and ASP.NET Core.
+            I also help teams move desktop applications and
+            services from .NET Framework to modern .NET.
+            I often start by separating the business rules from
+            the code that reads and writes data. That gives us
+            a way to test each change while people keep using
+            the application.
           </p>
+
         </article>
 
         <article class="focus-item">
-          <h3>Distributed Systems, ETL Pipelines, and API Integrations</h3>
+
+          <h3>ETL pipelines and API integrations</h3>
+
           <p>
-            Design explicit service boundaries and fault-tolerant ingestion, normalization, and synchronization pipelines across REST&nbsp;APIs, SOAP, WCF, FTP/FTPS, flat files, and relational databases (Microsoft SQL Server, MySQL), including OAuth&nbsp;2.0 and accounting or ERP workflows.
+            I build ETL pipelines that move data between online
+            stores, accounting software, and ERP systems.
+            Some use REST APIs with OAuth 2.0. Others still exchange
+            files over FTP or FTPS or talk to SOAP services through
+            WCF. What if an API accepts an invoice but the connection
+            drops before we get a response? We need a way to pick up
+            where we left off without recording the invoice twice.
           </p>
+
         </article>
 
         <article class="focus-item">
-          <h3>SQL, Memory Performance, and AI-Assisted Engineering</h3>
+
+          <h3>Performance and concurrency</h3>
+
           <p>
-            Diagnose and resolve SQL query and memory bottlenecks, build internal developer tooling, improve system observability, and integrate AI coding workflows under strict human verification and deterministic testing.
+            I tune queries in SQL Server and MySQL and investigate
+            how .NET applications use memory and handle concurrent
+            work. On one project, I used the Task Parallel Library
+            to cut the time a daily data processing job took from
+            24 hours to 2 hours. That gave us time to rerun it the
+            same day if we needed to.
           </p>
+
         </article>
+
       </div>
     </div>
   </section>
 
-  <!-- Engineering Principles Section -->
+  <!-- How I work -->
+
   <section id="philosophy" aria-labelledby="philosophy-heading">
     <div class="container editorial-grid">
-      <h2 id="philosophy-heading">How I Work</h2>
+
+      <h2 id="philosophy-heading">How I work</h2>
+
       <div class="editorial-body">
+
         <ul class="principles-list" role="list">
+
           <li>
-            <strong>Explicit boundaries over abstractions:</strong> Clear data models and readable code outlast framework trends; every unnecessary abstraction adds maintenance cost.
+            <strong>
+              I start with the people who use the software.
+            </strong>
+            If a report takes an hour to run, I want to know
+            who’s waiting for it and what they need to do next.
           </li>
+
           <li>
-            <strong>Design for the next engineer:</strong> Code is read, debugged, and extended far more often than it is written, so maintainability comes first.
+            <strong>
+              I measure before I change things.
+            </strong>
+            I look at query plans, I/O, and memory allocations,
+            then run the same workload again to see what improved.
           </li>
+
           <li>
-            <strong>Diagnostics before changes:</strong> Measure memory, I/O, and query plans first, then ship small, verifiable changes instead of firefighting.
+            <strong>
+              I write for the next person who has to debug the code.
+            </strong>
+            I want them to be able to trace a request, see where
+            the data changes, and reproduce the problem with a test.
           </li>
+
           <li>
-            <strong>Direct communication:</strong> Realistic estimates, clear trade-offs, and pragmatic architecture built for long-term operation.
+            <strong>
+              I talk through the trade-offs.
+            </strong>
+            When there’s more than one way forward, I explain what
+            each option would take, where the risks are, and which
+            one I’d choose.
           </li>
+
         </ul>
+
       </div>
     </div>
   </section>
+
 </main>
 
-<!-- Minimal Editorial Colophon -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p class="footer-copy">Copyright 2026 Dmytro Skryzhevskyi · Direct contact for engineering roles and B2B inquiries:</p>
-    <a href="mailto:dskrizhewsky@gmail.com" class="footer-link">dskrizhewsky@gmail.com</a>
+
+    <p class="footer-copy">
+      © 2026 Dmytro Skryzhevskyi · Have a project or a role in mind?
+    </p>
+
+    <a href="mailto:dskrizhewsky@gmail.com" class="footer-link">
+      dskrizhewsky@gmail.com
+    </a>
+
   </div>
 </footer>
+
 </body>
 </html>
