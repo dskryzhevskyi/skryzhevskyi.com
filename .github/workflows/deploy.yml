@@ -19,9 +19,12 @@ jobs:
           chmod 600 ~/.ssh/deploy_key
           ssh-keyscan -p "${{ secrets.HETZNER_SSH_PORT }}" -H "${{ secrets.HETZNER_HOST }}" >> ~/.ssh/known_hosts
 
-      - name: Upload index.html and portrait.webp
+      - name: Upload static site files
         run: |
           scp -P "${{ secrets.HETZNER_SSH_PORT }}" \
             -i ~/.ssh/deploy_key \
-            ./index.html ./portrait.webp \
+            ./index.html \
+            ./portrait.webp \
+            ./robots.txt \
+            ./sitemap.xml \
             "${{ secrets.HETZNER_USER }}@${{ secrets.HETZNER_HOST }}:/root/skryzhevskyi.com/"
