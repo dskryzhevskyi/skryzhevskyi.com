@@ -2,30 +2,40 @@ name: Deploy static site
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      HOST: ${{ secrets.HETZNER_HOST }}
+      PORT: ${{ secrets.HETZNER_SSH_PORT }}
+      SSH_USER: ${{ secrets.HETZNER_USER }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: Configure SSH key
+      - name: Check static files
         run: |
+          for file in index.html portrait.webp orbit.webp robots.txt sitemap.xml; do
+            test -s "$file" || { echo "Missing or empty file $file"; exit 1; }
+          done
+
+      - name: Configure SSH
+        env:
+          SSH_KEY: ${{ secrets.HETZNER_SSH_KEY }}
+        run: |
+          umask 077
           mkdir -p ~/.ssh
-          printf '%s\n' "${{ secrets.HETZNER_SSH_KEY }}" > ~/.ssh/deploy_key
-          chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -p "${{ secrets.HETZNER_SSH_PORT }}" -H "${{ secrets.HETZNER_HOST }}" >> ~/.ssh/known_hosts
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          ssh-keyscan -p "$PORT" -H "$HOST" >> ~/.ssh/known_hosts
 
       - name: Upload static site files
         run: |
-          scp -r -P "${{ secrets.HETZNER_SSH_PORT }}" \
-            -i ~/.ssh/deploy_key \
-            ./index.html \
-            ./portrait.webp \
-            ./robots.txt \
-            ./sitemap.xml \
-            ./fonts \
-            "${{ secrets.HETZNER_USER }}@${{ secrets.HETZNER_HOST }}:/root/skryzhevskyi.com/"
+          scp -P "$PORT" -i ~/.ssh/deploy_key \
+            ./index.html ./portrait.webp ./orbit.webp ./robots.txt ./sitemap.xml \
+            "$SSH_USER@$HOST:/root/skryzhevskyi.com/"
