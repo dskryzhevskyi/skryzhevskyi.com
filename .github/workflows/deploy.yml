@@ -21,7 +21,7 @@ jobs:
 
       - name: Check static files
         run: |
-          for file in index.html portrait.webp orbit.webp robots.txt sitemap.xml; do
+          for file in index.html portrait.webp orbit.webp favicon-32.png favicon-192.png apple-touch-icon.png robots.txt sitemap.xml; do
             test -s "$file" || { echo "Missing or empty file $file"; exit 1; }
           done
 
@@ -37,5 +37,5 @@ jobs:
       - name: Upload static site files
         run: |
           scp -P "$PORT" -i ~/.ssh/deploy_key \
-            ./index.html ./portrait.webp ./orbit.webp ./robots.txt ./sitemap.xml \
+            ./index.html ./portrait.webp ./orbit.webp ./favicon-32.png ./favicon-192.png ./apple-touch-icon.png ./robots.txt ./sitemap.xml \
             "$SSH_USER@$HOST:/root/skryzhevskyi.com/"
