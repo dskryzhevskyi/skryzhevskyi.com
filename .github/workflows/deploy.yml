@@ -21,10 +21,11 @@ jobs:
 
       - name: Upload static site files
         run: |
-          scp -P "${{ secrets.HETZNER_SSH_PORT }}" \
+          scp -r -P "${{ secrets.HETZNER_SSH_PORT }}" \
             -i ~/.ssh/deploy_key \
             ./index.html \
             ./portrait.webp \
             ./robots.txt \
             ./sitemap.xml \
+            ./fonts \
             "${{ secrets.HETZNER_USER }}@${{ secrets.HETZNER_HOST }}:/root/skryzhevskyi.com/"
