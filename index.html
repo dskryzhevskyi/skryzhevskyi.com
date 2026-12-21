@@ -1,666 +1,677 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Dmytro Skryzhevskyi · Senior C# and .NET Engineer</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
-    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png"/>
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"/>
-    <meta name="author" content="Dmytro Skryzhevskyi"/>
-    <meta name="description"
-          content="Dmytro Skryzhevskyi — Senior C# and .NET Engineer. I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines."/>
-    <link rel="canonical" href="https://skryzhevskyi.com/"/>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dmytro Skryzhevskyi · Senior C# and .NET Engineer</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png"/>
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"/>
+  <meta name="author" content="Dmytro Skryzhevskyi"/>
+  <meta name="description"
+        content="Dmytro Skryzhevskyi, Senior C# and .NET Engineer. Architecture, modernization, and reliability of large-scale .NET, React, and Azure systems and data pipelines."/>
+  <link rel="canonical" href="https://skryzhevskyi.com/"/>
 
-    <!-- OpenGraph Metadata -->
-    <meta property="og:type" content="profile"/>
-    <meta property="og:locale" content="en_US"/>
-    <meta property="og:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Engineer"/>
-    <meta property="og:description"
-          content="I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines."/>
-    <meta property="og:url" content="https://skryzhevskyi.com/"/>
-    <meta property="og:site_name" content="skryzhevskyi.com"/>
-    <meta property="og:image" content="https://skryzhevskyi.com/portrait.webp?v=2"/>
-    <meta property="og:image:alt" content="Dmytro Skryzhevskyi"/>
-    <meta property="profile:first_name" content="Dmytro"/>
-    <meta property="profile:last_name" content="Skryzhevskyi"/>
+  <!-- OpenGraph Metadata -->
+  <meta property="og:type" content="profile"/>
+  <meta property="og:locale" content="en_US"/>
+  <meta property="og:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Engineer"/>
+  <meta property="og:description"
+        content="Keeping complex software systems coherent as they grow, integrate, and change under real load."/>
+  <meta property="og:url" content="https://skryzhevskyi.com/"/>
+  <meta property="og:site_name" content="skryzhevskyi.com"/>
+  <meta property="og:image" content="https://skryzhevskyi.com/portrait.webp?v=2"/>
+  <meta property="og:image:alt" content="Dmytro Skryzhevskyi"/>
+  <meta property="profile:first_name" content="Dmytro"/>
+  <meta property="profile:last_name" content="Skryzhevskyi"/>
 
-    <!-- Twitter Card Metadata -->
-    <meta name="twitter:card" content="summary"/>
-    <meta name="twitter:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Engineer"/>
-    <meta name="twitter:description"
-          content="I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines."/>
-    <meta name="twitter:image" content="https://skryzhevskyi.com/portrait.webp?v=2"/>
-    <meta name="twitter:image:alt" content="Dmytro Skryzhevskyi"/>
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="Dmytro Skryzhevskyi · Senior C# and .NET Engineer"/>
+  <meta name="twitter:description"
+        content="Keeping complex software systems coherent as they grow, integrate, and change under real load."/>
+  <meta name="twitter:image" content="https://skryzhevskyi.com/portrait.webp?v=2"/>
+  <meta name="twitter:image:alt" content="Dmytro Skryzhevskyi"/>
 
-    <!-- Schema.org Structured Data (WebSite, ProfilePage & Person) -->
-    <script type="application/ld+json">
+  <!-- Schema.org Structured Data (WebSite, ProfilePage & Person) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
         {
-            "@context": "https://schema.org",
-            "@graph": [
-                {
-                    "@type": "WebSite",
-                    "@id": "https://skryzhevskyi.com/#website",
-                    "url": "https://skryzhevskyi.com/",
-                    "name": "Dmytro Skryzhevskyi",
-                    "publisher": {
-                        "@id": "https://skryzhevskyi.com/#person"
-                    }
-                },
-                {
-                    "@type": "ProfilePage",
-                    "@id": "https://skryzhevskyi.com/#webpage",
-                    "url": "https://skryzhevskyi.com/",
-                    "name": "Dmytro Skryzhevskyi · Senior C# and .NET Engineer",
-                    "isPartOf": {
-                        "@id": "https://skryzhevskyi.com/#website"
-                    },
-                    "mainEntity": {
-                        "@id": "https://skryzhevskyi.com/#person"
-                    }
-                },
-                {
-                    "@type": "Person",
-                    "@id": "https://skryzhevskyi.com/#person",
-                    "name": "Dmytro Skryzhevskyi",
-                    "givenName": "Dmytro",
-                    "familyName": "Skryzhevskyi",
-                    "alternateName": [
-                        "Дмитро Скрижевський",
-                        "Дмитрий Скрижевский",
-                        "Dmitri Skrijevski"
-                    ],
-                    "jobTitle": "Senior C# and .NET Engineer",
-                    "description": "I build .NET backends, connect business applications, and work on the performance of distributed systems and ETL pipelines.",
-                    "url": "https://skryzhevskyi.com/",
-                    "mainEntityOfPage": {
-                        "@id": "https://skryzhevskyi.com/#webpage"
-                    },
-                    "image": "https://skryzhevskyi.com/portrait.webp?v=2",
-                    "email": "dskrizhewsky@gmail.com",
-                    "alumniOf": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "Odessa Polytechnic State University"
-                    },
-                    "knowsLanguage": [
-                        {
-                            "@type": "Language",
-                            "name": "Russian",
-                            "identifier": "ru"
-                        },
-                        {
-                            "@type": "Language",
-                            "name": "Ukrainian",
-                            "identifier": "uk"
-                        },
-                        {
-                            "@type": "Language",
-                            "name": "English",
-                            "identifier": "en"
-                        },
-                        {
-                            "@type": "Language",
-                            "name": "French",
-                            "identifier": "fr"
-                        },
-                        {
-                            "@type": "Language",
-                            "name": "German",
-                            "identifier": "de"
-                        }
-                    ],
-                    "sameAs": [
-                        "https://skrz.pro/",
-                        "https://github.com/dskryzhevskyi",
-                        "https://www.linkedin.com/in/dskryzhevskyi/",
-                        "https://x.com/dskryzhevskyi",
-                        "https://dou.ua/users/dmytro-skryzhevskyi/",
-                        "https://stackoverflow.com/users/dskryzhevskyi"
-                    ],
-                    "knowsAbout": [
-                        "C#",
-                        ".NET",
-                        ".NET Framework",
-                        "ASP.NET Core",
-                        "Software Modernization",
-                        "Performance Engineering",
-                        "Distributed Systems",
-                        "ETL",
-                        "REST API",
-                        "Data Integration",
-                        "Data-Oriented Design",
-                        "Microsoft SQL Server",
-                        "MySQL"
-                    ]
-                }
-            ]
+          "@type": "WebSite",
+          "@id": "https://skryzhevskyi.com/#website",
+          "url": "https://skryzhevskyi.com/",
+          "name": "Dmytro Skryzhevskyi",
+          "publisher": {
+            "@id": "https://skryzhevskyi.com/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://skryzhevskyi.com/#webpage",
+          "url": "https://skryzhevskyi.com/",
+          "name": "Dmytro Skryzhevskyi · Senior C# and .NET Engineer",
+          "isPartOf": {
+            "@id": "https://skryzhevskyi.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://skryzhevskyi.com/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://skryzhevskyi.com/#person",
+          "name": "Dmytro Skryzhevskyi",
+          "givenName": "Dmytro",
+          "familyName": "Skryzhevskyi",
+          "alternateName": [
+            "Дмитро Скрижевський",
+            "Дмитрий Скрижевский",
+            "Dmitri Skrijevski"
+          ],
+          "jobTitle": "Senior C# and .NET Engineer",
+          "description": "Architecture, modernization, and operational reliability of large-scale .NET, React, and Azure systems and data pipelines.",
+          "url": "https://skryzhevskyi.com/",
+          "mainEntityOfPage": {
+            "@id": "https://skryzhevskyi.com/#webpage"
+          },
+          "image": "https://skryzhevskyi.com/portrait.webp?v=2",
+          "email": "dskrizhewsky@gmail.com",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Odessa Polytechnic State University"
+          },
+          "knowsLanguage": [
+            {
+              "@type": "Language",
+              "name": "Russian",
+              "identifier": "ru"
+            },
+            {
+              "@type": "Language",
+              "name": "Ukrainian",
+              "identifier": "uk"
+            },
+            {
+              "@type": "Language",
+              "name": "English",
+              "identifier": "en"
+            },
+            {
+              "@type": "Language",
+              "name": "French",
+              "identifier": "fr"
+            },
+            {
+              "@type": "Language",
+              "name": "German",
+              "identifier": "de"
+            }
+          ],
+          "sameAs": [
+            "https://skrz.pro/",
+            "https://github.com/dskryzhevskyi",
+            "https://www.linkedin.com/in/dskryzhevskyi/",
+            "https://x.com/dskryzhevskyi",
+            "https://dou.ua/users/dmytro-skryzhevskyi/",
+            "https://stackoverflow.com/users/dskryzhevskyi"
+          ],
+          "knowsAbout": [
+            "Software Architecture",
+            "System Evolution",
+            "Operational Reliability",
+            "C#",
+            ".NET",
+            ".NET Framework",
+            "ASP.NET Core",
+            "React",
+            "Microsoft Azure",
+            "CI/CD",
+            "Software Modernization",
+            "Performance Engineering",
+            "Distributed Systems",
+            "ETL",
+            "REST API",
+            "OAuth 2.0",
+            "Data Integration",
+            "Data-Oriented Design",
+            "Microsoft SQL Server",
+            "MySQL",
+            "PostgreSQL"
+          ]
         }
-    </script>
+      ]
+    }
+  </script>
 
-    <style>
-        /* ==========================================================================
-           Self-Hosted Typography (GDPR and DSGVO Compliant, Zero External Requests)
-           ========================================================================== */
-        @font-face {
-            font-family: 'Inter';
-            font-style: normal;
-            font-weight: 400;
-            font-display: swap;
-            src: url('fonts/inter-400.woff2') format('woff2');
-        }
+  <style>
+    /* ==========================================================================
+       Self-Hosted Typography (GDPR and DSGVO Compliant, Zero External Requests)
+       ========================================================================== */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('fonts/inter-400.woff2') format('woff2');
+    }
 
-        @font-face {
-            font-family: 'Inter';
-            font-style: normal;
-            font-weight: 500;
-            font-display: swap;
-            src: url('fonts/inter-500.woff2') format('woff2');
-        }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url('fonts/inter-500.woff2') format('woff2');
+    }
 
-        @font-face {
-            font-family: 'Inter';
-            font-style: normal;
-            font-weight: 600;
-            font-display: swap;
-            src: url('fonts/inter-600.woff2') format('woff2');
-        }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('fonts/inter-600.woff2') format('woff2');
+    }
 
-        :root {
-            color-scheme: dark;
-            --ink: #f3f6ff;
-            --muted: #b7c5df;
-            --line: #22304b;
-            --cyan: #67e7fa;
-            --bg: #03091b
-        }
+    :root {
+      color-scheme: dark;
+      --ink: #f3f6ff;
+      --muted: #b7c5df;
+      --line: #22304b;
+      --cyan: #67e7fa;
+      --bg: #03091b
+    }
 
-        * {
-            box-sizing: border-box
-        }
+    * {
+      box-sizing: border-box
+    }
 
-        html {
-            scroll-padding-top: 24px
-        }
+    html {
+      scroll-padding-top: 24px
+    }
 
-        body {
-            margin: 0;
-            color: var(--ink);
-            background: var(--bg);
-            font: 17px/1.76 Inter, system-ui, Arial, sans-serif
-        }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font: 17px/1.76 Inter, system-ui, Arial, sans-serif
+    }
 
-        h1, h2, h3, p, figure, ul {
-            margin: 0
-        }
+    h1, h2, h3, p, figure, ul {
+      margin: 0
+    }
 
-        a {
-            color: inherit;
-            text-decoration: none
-        }
+    a {
+      color: inherit;
+      text-decoration: none
+    }
 
-        a:hover, .inline-link, .footer-link {
-            color: var(--cyan)
-        }
+    a:hover, .inline-link, .footer-link {
+      color: var(--cyan)
+    }
 
-        a:focus-visible {
-            outline: 2px solid var(--cyan);
-            outline-offset: 5px
-        }
+    a:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 5px
+    }
 
-        .skip-link {
-            position: absolute;
-            left: 1rem;
-            top: -100px;
-            background: #111b38;
-            padding: 10px;
-            z-index: 5
-        }
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -100px;
+      background: #111b38;
+      padding: 10px;
+      z-index: 5
+    }
 
-        .skip-link:focus {
-            top: 0
-        }
+    .skip-link:focus {
+      top: 0
+    }
 
-        .container {
-            width: min(1120px, 90%);
-            margin: auto
-        }
+    .container {
+      width: min(1120px, 90%);
+      margin: auto
+    }
 
-        .site-header {
-            background: radial-gradient(ellipse at 68% 45%, #0a1634, transparent 58%);
-            padding-bottom: 38px
-        }
+    .site-header {
+      background: radial-gradient(ellipse at 68% 45%, #0a1634, transparent 58%);
+      padding-bottom: 38px
+    }
 
-        .site-nav, .footer-inner {
-            display: flex;
-            align-items: center;
-            gap: 34px;
-            font-size: 15px;
-            font-weight: 500;
-            color: #d4dff4
-        }
+    .site-nav, .footer-inner {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #d4dff4
+    }
 
-        .site-nav {
-            min-height: 80px;
-            border-bottom: 1px solid var(--line)
-        }
+    .site-nav {
+      min-height: 80px;
+      border-bottom: 1px solid var(--line)
+    }
 
-        .brand {
-            margin-right: auto;
-            line-height: 1;
-            font-size: 26px;
-            font-weight: 700;
-            letter-spacing: -1.6px
-        }
+    .brand {
+      margin-right: auto;
+      line-height: 1;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -1.6px
+    }
 
-        .brand span {
-            color: var(--cyan)
-        }
+    .brand span {
+      color: var(--cyan)
+    }
 
+    .hero-layout {
+      display: grid;
+      grid-template-columns:47% 53%;
+      align-items: center;
+      padding: 18px 0
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 1
+    }
+
+    h1 {
+      font-size: clamp(50px, 5.9vw, 78px);
+      line-height: 1.04;
+      letter-spacing: -.055em;
+      font-weight: 700
+    }
+
+    h1 span {
+      display: block;
+      width: fit-content;
+      padding-right: .09em;
+      background: linear-gradient(104deg, #c59aff, #88baff 55%, #5de7f5);
+      background-clip: text;
+      color: transparent
+    }
+
+    .header-role {
+      font-size: clamp(20px, 2vw, 26px);
+      font-weight: 600;
+      letter-spacing: -.03em;
+      margin: 21px 0 8px;
+      line-height: 1.32
+    }
+
+    .header-subtitle {
+      color: var(--muted);
+      max-width: 435px;
+      font-size: 18px;
+      line-height: 1.6;
+      text-wrap: pretty
+    }
+
+    .contact-links-grid {
+      display: flex;
+      justify-content: space-between;
+      border-block: 1px solid var(--line);
+      padding: 16px 0;
+      gap: 10px
+    }
+
+    .contact-item {
+      font-style: normal;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      font-size: 16px;
+      font-weight: 500
+    }
+
+    .contact-item-icon {
+      display: flex;
+      color: #8edafc
+    }
+
+    .contact-item-icon svg {
+      width: 21px;
+      height: 21px
+    }
+
+    .contact-item-value {
+      display: none
+    }
+
+    .contact-item:first-child .contact-item-value {
+      display: inline
+    }
+
+    .contact-item:first-child .contact-item-label {
+      display: none
+    }
+
+    main, .site-footer {
+      background: #080f21
+    }
+
+    .editorial-grid {
+      display: grid;
+      grid-template-columns:32% 1fr;
+      padding: 64px 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    h2 {
+      font-size: 32px;
+      line-height: 1.25;
+      letter-spacing: -.04em
+    }
+
+    h2:before {
+      content: "//";
+      font: 500 19px monospace;
+      color: #69dff4;
+      margin-right: 13px;
+      vertical-align: 4px
+    }
+
+    .editorial-body {
+      color: #c3cee2;
+      max-width: 720px
+    }
+
+    .editorial-body > * + *, .principles-list li + li {
+      margin-top: 20px
+    }
+
+    h3, strong {
+      color: var(--ink)
+    }
+
+    h3 {
+      font-size: 21px;
+      margin-bottom: 6px;
+      letter-spacing: -.02em
+    }
+
+    .focus-item + .focus-item {
+      margin-top: 30px
+    }
+
+    .focus-item p + p {
+      margin-top: 12px
+    }
+
+    .principles-list {
+      list-style: none;
+      padding: 0
+    }
+
+    .footer-inner {
+      padding: 34px 0;
+      justify-content: space-between
+    }
+
+    .inline-link:hover, .footer-link:hover {
+      text-decoration: underline
+    }
+
+    @media (max-width: 900px) {
+      .hero-layout {
+        padding: 38px 0
+      }
+
+      .header-subtitle {
+        font-size: 16px
+      }
+
+      .editorial-grid {
+        grid-template-columns:1fr;
+        gap: 22px;
+        padding: 38px 0
+      }
+
+      .contact-item {
+        font-size: 14px;
+        gap: 6px
+      }
+
+      .footer-inner {
+        flex-wrap: wrap;
+        gap: 8px
+      }
+    }
+
+    @media (max-width: 750px) {
+      .container {
+        width: min(91%, 540px)
+      }
+
+      .site-nav {
+        min-height: 64px;
+        gap: clamp(10px, 3.8vw, 22px);
+        font-size: clamp(12px, 3.5vw, 15px)
+      }
+
+      .brand {
+        font-size: 22px
+      }
+
+      .hero-layout {
+        grid-template-columns:100%;
+        text-align: center;
+        padding: 28px 0 10px
+      }
+
+      h1 {
+        font-size: clamp(40px, 11vw, 57px)
+      }
+
+      h1 span {
+        margin: auto
+      }
+
+      .header-role {
+        margin: 16px 0 6px
+      }
+
+      .header-subtitle {
+        margin: auto;
+        text-wrap: balance;
+        font-size: 15px
+      }
+
+      .hero-portrait {
+        width: min(100%, 400px);
+        margin: 8px auto 0
+      }
+
+      .contact-links-grid {
+        padding: 8px 0 12px;
+        flex-wrap: wrap;
+        gap: 0;
+        justify-content: space-around
+      }
+
+      .contact-item:first-child {
+        width: 100%;
+        justify-content: center;
+        color: var(--cyan);
+        font-size: 16px
+      }
+
+      .contact-item-icon svg {
+        width: 17px;
+        height: 17px
+      }
+
+      .site-header {
+        padding-bottom: 20px
+      }
+
+      body {
+        font-size: 16px
+      }
+
+      h2 {
+        font-size: 27px
+      }
+    }
+
+    @media (max-width: 370px) {
+      .contact-item {
+        font-size: 12px;
+        gap: 4px
+      }
+
+      .brand {
+        font-size: 18px
+      }
+    }
+
+    @media print {
+      body, main, .site-header, .site-footer {
+        background: white;
+        color: black
+      }
+
+      .site-nav, .hero-portrait {
+        display: none
+      }
+
+      .hero-layout {
+        display: block
+      }
+
+      h1 span, .editorial-body, .header-subtitle, strong, h3, a, .footer-inner {
+        color: black
+      }
+
+      h1 {
+        font-size: 32pt
+      }
+
+      .editorial-grid {
+        padding: 14px 0
+      }
+    }
+
+    .contact-item:last-child .contact-item-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%)
+    }
+
+    .contact-item:last-child {
+      min-width: 40px;
+      justify-content: center;
+      gap: 0
+    }
+
+    .contact-item:hover .contact-item-icon {
+      color: #c7afff
+    }
+
+    @media screen {
+      .hero-layout {
+        position: relative;
+        isolation: isolate;
+        grid-template-columns:58% 42%;
+        padding: 44px 0 0
+      }
+
+      .hero-layout:after {
+        content: "";
+        grid-column: 1/-1;
+        width: 100%;
+        aspect-ratio: 1120/246;
+        margin-top: -3%;
+        background: url(orbit.webp) center/100% 100% no-repeat;
+        mix-blend-mode: screen;
+        mask-image: linear-gradient(transparent, black 15%, black 88%, transparent), linear-gradient(to right, transparent, black 9%, black 96%, transparent);
+        mask-composite: intersect
+      }
+
+      .hero-portrait {
+        width: 53%;
+        justify-self: center;
+        position: relative;
+        align-self: start;
+        margin-top: 3px
+      }
+
+      .hero-portrait img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+        object-fit: cover;
+        object-position: center 23%;
+        border-radius: 50%;
+        border: 3px solid #08152f;
+        box-shadow: 0 0 0 1px #8cd6ff99, 0 0 50px #3551c83b
+      }
+
+      @media (max-width: 750px) {
         .hero-layout {
-            display: grid;
-            grid-template-columns:47% 53%;
-            align-items: center;
-            padding: 18px 0
+          grid-template-columns:1fr;
+          padding: 24px 0 4px
         }
 
-        .hero-copy {
-            position: relative;
-            z-index: 1
+        .hero-portrait {
+          grid-row: 1;
+          width: min(39%, 160px);
+          margin: 0 auto 19px
         }
 
-        h1 {
-            font-size: clamp(50px, 5.9vw, 78px);
-            line-height: 1.04;
-            letter-spacing: -.055em;
-            font-weight: 700
+        .hero-layout:after {
+          width: 108%;
+          aspect-ratio: 3.65;
+          margin: 10px 0 4px -4%;
+          background-size: 116% auto;
+          background-position: 90% center
         }
-
-        h1 span {
-            display: block;
-            width: fit-content;
-            padding-right: .09em;
-            background: linear-gradient(104deg, #c59aff, #88baff 55%, #5de7f5);
-            background-clip: text;
-            color: transparent
-        }
-
-        .header-role {
-            font-size: clamp(20px, 2vw, 26px);
-            font-weight: 600;
-            letter-spacing: -.03em;
-            margin: 21px 0 8px;
-            line-height: 1.32
-        }
-
-        .header-subtitle {
-            color: var(--muted);
-            max-width: 435px;
-            font-size: 18px;
-            line-height: 1.6;
-            text-wrap: pretty
-        }
-
-        .contact-links-grid {
-            display: flex;
-            justify-content: space-between;
-            border-block: 1px solid var(--line);
-            padding: 16px 0;
-            gap: 10px
-        }
-
-        .contact-item {
-            font-style: normal;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            min-height: 44px;
-            font-size: 16px;
-            font-weight: 500
-        }
-
-        .contact-item-icon {
-            display: flex;
-            color: #8edafc
-        }
-
-        .contact-item-icon svg {
-            width: 21px;
-            height: 21px
-        }
-
-        .contact-item-value {
-            display: none
-        }
-
-        .contact-item:first-child .contact-item-value {
-            display: inline
-        }
-
-        .contact-item:first-child .contact-item-label {
-            display: none
-        }
-
-        main, .site-footer {
-            background: #080f21
-        }
-
-        .editorial-grid {
-            display: grid;
-            grid-template-columns:32% 1fr;
-            padding: 64px 0;
-            border-bottom: 1px solid var(--line)
-        }
-
-        h2 {
-            font-size: 32px;
-            line-height: 1.25;
-            letter-spacing: -.04em
-        }
-
-        h2:before {
-            content: "//";
-            font: 500 19px monospace;
-            color: #69dff4;
-            margin-right: 13px;
-            vertical-align: 4px
-        }
-
-        .editorial-body {
-            color: #c3cee2;
-            max-width: 720px
-        }
-
-        .editorial-body > * + *, .principles-list li + li {
-            margin-top: 20px
-        }
-
-        h3, strong {
-            color: var(--ink)
-        }
-
-        h3 {
-            font-size: 21px;
-            margin-bottom: 6px;
-            letter-spacing: -.02em
-        }
-
-        .focus-item + .focus-item {
-            margin-top: 30px
-        }
-
-        .principles-list {
-            list-style: none;
-            padding: 0
-        }
-
-        .footer-inner {
-            padding: 34px 0;
-            justify-content: space-between
-        }
-
-        .inline-link:hover, .footer-link:hover {
-            text-decoration: underline
-        }
-
-        @media (max-width: 900px) {
-            .hero-layout {
-                padding: 38px 0
-            }
-
-            .header-subtitle {
-                font-size: 16px
-            }
-
-            .editorial-grid {
-                grid-template-columns:1fr;
-                gap: 22px;
-                padding: 38px 0
-            }
-
-            .contact-item {
-                font-size: 14px;
-                gap: 6px
-            }
-
-            .footer-inner {
-                flex-wrap: wrap;
-                gap: 8px
-            }
-        }
-
-        @media (max-width: 750px) {
-            .container {
-                width: min(91%, 540px)
-            }
-
-            .site-nav {
-                min-height: 64px;
-                gap: clamp(10px, 3.8vw, 22px);
-                font-size: clamp(12px, 3.5vw, 15px)
-            }
-
-            .brand {
-                font-size: 22px
-            }
-
-            .hero-layout {
-                grid-template-columns:100%;
-                text-align: center;
-                padding: 28px 0 10px
-            }
-
-            h1 {
-                font-size: clamp(40px, 11vw, 57px)
-            }
-
-            h1 span {
-                margin: auto
-            }
-
-            .header-role {
-                margin: 16px 0 6px
-            }
-
-            .header-subtitle {
-                margin: auto;
-                text-wrap: balance;
-                font-size: 15px
-            }
-
-            .hero-portrait {
-                width: min(100%, 400px);
-                margin: 8px auto 0
-            }
-
-            .contact-links-grid {
-                padding: 8px 0 12px;
-                flex-wrap: wrap;
-                gap: 0;
-                justify-content: space-around
-            }
-
-            .contact-item:first-child {
-                width: 100%;
-                justify-content: center;
-                color: var(--cyan);
-                font-size: 16px
-            }
-
-            .contact-item-icon svg {
-                width: 17px;
-                height: 17px
-            }
-
-            .site-header {
-                padding-bottom: 20px
-            }
-
-            body {
-                font-size: 16px
-            }
-
-            h2 {
-                font-size: 27px
-            }
-        }
-
-        @media (max-width: 370px) {
-            .contact-item {
-                font-size: 12px;
-                gap: 4px
-            }
-
-            .brand {
-                font-size: 18px
-            }
-        }
-
-        @media print {
-            body, main, .site-header, .site-footer {
-                background: white;
-                color: black
-            }
-
-            .site-nav, .hero-portrait {
-                display: none
-            }
-
-            .hero-layout {
-                display: block
-            }
-
-            h1 span, .editorial-body, .header-subtitle, strong, h3, a, .footer-inner {
-                color: black
-            }
-
-            h1 {
-                font-size: 32pt
-            }
-
-            .editorial-grid {
-                padding: 14px 0
-            }
-        }
-
-        .contact-item:last-child .contact-item-label {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            overflow: hidden;
-            clip-path: inset(50%)
-        }
-
-        .contact-item:last-child {
-            min-width: 40px;
-            justify-content: center;
-            gap: 0
-        }
-
-        .contact-item:hover .contact-item-icon {
-            color: #c7afff
-        }
-
-        @media screen {
-            .hero-layout {
-                position: relative;
-                isolation: isolate;
-                grid-template-columns:58% 42%;
-                padding: 44px 0 0
-            }
-
-            .hero-layout:after {
-                content: "";
-                grid-column: 1/-1;
-                width: 100%;
-                aspect-ratio: 1120/246;
-                margin-top: -3%;
-                background: url(orbit.webp) center/100% 100% no-repeat;
-                mix-blend-mode: screen;
-                mask-image: linear-gradient(transparent, black 15%, black 88%, transparent), linear-gradient(to right, transparent, black 9%, black 96%, transparent);
-                mask-composite: intersect
-            }
-
-            .hero-portrait {
-                width: 53%;
-                justify-self: center;
-                position: relative;
-                align-self: start;
-                margin-top: 3px
-            }
-
-            .hero-portrait img {
-                display: block;
-                width: 100%;
-                height: auto;
-                aspect-ratio: 1;
-                object-fit: cover;
-                object-position: center 23%;
-                border-radius: 50%;
-                border: 3px solid #08152f;
-                box-shadow: 0 0 0 1px #8cd6ff99, 0 0 50px #3551c83b
-            }
-
-            @media (max-width: 750px) {
-                .hero-layout {
-                    grid-template-columns:1fr;
-                    padding: 24px 0 4px
-                }
-
-                .hero-portrait {
-                    grid-row: 1;
-                    width: min(39%, 160px);
-                    margin: 0 auto 19px
-                }
-
-                .hero-layout:after {
-                    width: 108%;
-                    aspect-ratio: 3.65;
-                    margin: 10px 0 4px -4%;
-                    background-size: 116% auto;
-                    background-position: 90% center
-                }
-            }
-        }
-    </style>
-    </style>
-    <script defer src="https://analytics.skrz.pro/script.js"
-            data-website-id="d03cb982-bed0-48fc-9f3c-a7c2841150e4"></script>
+      }
+    }
+  </style>
+  <script defer src="https://analytics.skrz.pro/script.js"
+          data-website-id="d03cb982-bed0-48fc-9f3c-a7c2841150e4"></script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to content</a>
 
 <!-- Editorial Masthead Header -->
 <header class="site-header">
-    <div class="container">
-        <nav class="site-nav" aria-label="Primary Navigation"><a class="brand" href="./"
-                                                                 aria-label="Dmytro Skryzhevskyi home">DS<span>.</span></a>
-            <a href="#about">About me</a>
-            <a href="#focus">What I work on</a>
-            <a href="#philosophy">How I work</a>
-        </nav>
-        <div class="hero-layout">
-            <div class="hero-copy">
-                <h1>Dmytro <span>Skryzhevskyi</span></h1>
-                <p class="header-role">Senior C#&nbsp;&amp;&nbsp;.NET Engineer</p>
-                <p class="header-subtitle">I build backend services and connect the systems businesses use every
-                    day.</p>
-            </div>
-            <figure class="hero-portrait">
-                <img
-                        src="portrait.webp?v=2"
-                        alt="Dmytro Skryzhevskyi"
-                        width="172"
-                        height="172"
-                        fetchpriority="high"
-                        onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 188 188%22%3E%3Crect width=%22188%22 height=%22188%22 fill=%22none%22/%3E%3Ccircle cx=%2294%22 cy=%2294%22 r=%2270%22 fill=%22none%22 stroke=%22%23E28B4F%22 stroke-opacity=%220.28%22 stroke-width=%221.5%22/%3E%3Ctext x=%2294%22 y=%22108%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2244%22 letter-spacing=%222%22 fill=%22%23E28B4F%22%3EDS%3C/text%3E%3C/svg%3E';"
-                />
-            </figure>
-        </div>
+  <div class="container">
+    <nav class="site-nav" aria-label="Primary Navigation"><a class="brand" href="./"
+                                                             aria-label="Dmytro Skryzhevskyi home">DS<span>.</span></a>
+      <a href="#about">About me</a>
+      <a href="#focus">What I work on</a>
+      <a href="#philosophy">How I work</a>
+    </nav>
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <h1>Dmytro <span>Skryzhevskyi</span></h1>
+        <p class="header-role">Senior C#&nbsp;&amp;&nbsp;.NET Engineer</p>
+        <p class="header-subtitle">Keeping complex software systems coherent as they grow, integrate, and
+          change under real load.</p>
+      </div>
+      <figure class="hero-portrait">
+        <img
+                src="portrait.webp?v=2"
+                alt="Dmytro Skryzhevskyi"
+                width="172"
+                height="172"
+                fetchpriority="high"
+                onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 188 188%22%3E%3Crect width=%22188%22 height=%22188%22 fill=%22none%22/%3E%3Ccircle cx=%2294%22 cy=%2294%22 r=%2270%22 fill=%22none%22 stroke=%22%23E28B4F%22 stroke-opacity=%220.28%22 stroke-width=%221.5%22/%3E%3Ctext x=%2294%22 y=%22108%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2244%22 letter-spacing=%222%22 fill=%22%23E28B4F%22%3EDS%3C/text%3E%3C/svg%3E';"
+        />
+      </figure>
+    </div>
 
-        <!-- Primary Contact and Social Links -->
-        <address class="header-contacts" aria-label="Contact and social links">
-            <div class="contact-links-grid">
-                <a href="mailto:dskrizhewsky@gmail.com" class="contact-item">
+    <!-- Primary Contact and Social Links -->
+    <address class="header-contacts" aria-label="Contact and social links">
+      <div class="contact-links-grid">
+        <a href="mailto:dskrizhewsky@gmail.com" class="contact-item">
             <span class="contact-item-icon" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
                    stroke-linecap="round" stroke-linejoin="round" focusable="false">
@@ -668,25 +679,25 @@
                 <path d="M3 7l9 6 9-6"></path>
               </svg>
             </span>
-                    <span class="contact-item-text">
+          <span class="contact-item-text">
               <span class="contact-item-label">Email</span>
               <span class="contact-item-value">dskrizhewsky@gmail.com</span>
             </span>
-                </a>
+        </a>
 
-                <a href="https://github.com/dskryzhevskyi" class="contact-item" rel="me noopener noreferrer">
+        <a href="https://github.com/dskryzhevskyi" class="contact-item" rel="me noopener noreferrer">
             <span class="contact-item-icon" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" focusable="false">
                 <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
               </svg>
             </span>
-                    <span class="contact-item-text">
+          <span class="contact-item-text">
               <span class="contact-item-label">GitHub</span>
               <span class="contact-item-value">github.com/dskryzhevskyi</span>
             </span>
-                </a>
+        </a>
 
-                <a href="https://skrz.pro" class="contact-item" rel="me noopener noreferrer">
+        <a href="https://skrz.pro" class="contact-item" rel="me noopener noreferrer">
             <span class="contact-item-icon" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
                    stroke-linecap="round" stroke-linejoin="round" focusable="false">
@@ -694,13 +705,13 @@
                 <path d="M8 9h8M8 13h8M8 17h5"></path>
               </svg>
             </span>
-                    <span class="contact-item-text">
+          <span class="contact-item-text">
               <span class="contact-item-label">Blog</span>
               <span class="contact-item-value">skrz.pro</span>
             </span>
-                </a>
+        </a>
 
-                <a href="https://www.linkedin.com/in/dskryzhevskyi/" class="contact-item" rel="me noopener noreferrer">
+        <a href="https://www.linkedin.com/in/dskryzhevskyi/" class="contact-item" rel="me noopener noreferrer">
             <span class="contact-item-icon" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
                    stroke-linecap="round" stroke-linejoin="round" focusable="false">
@@ -708,127 +719,142 @@
                 <path d="M8 11v5M8 8v.01M12 16v-3.5a2 2 0 0 1 4 0V16"></path>
               </svg>
             </span>
-                    <span class="contact-item-text">
+          <span class="contact-item-text">
               <span class="contact-item-label">LinkedIn</span>
               <span class="contact-item-value">linkedin.com/in/dskryzhevskyi</span>
             </span>
-                </a>
+        </a>
 
-                <a href="https://x.com/dskryzhevskyi" class="contact-item" rel="me noopener noreferrer">
+        <a href="https://x.com/dskryzhevskyi" class="contact-item" rel="me noopener noreferrer">
             <span class="contact-item-icon" aria-hidden="true">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" focusable="false">
                 <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
               </svg>
             </span>
-                    <span class="contact-item-text">
+          <span class="contact-item-text">
               <span class="contact-item-label">X</span>
               <span class="contact-item-value">x.com/dskryzhevskyi</span>
             </span>
-                </a>
-            </div>
-        </address>
+        </a>
+      </div>
+    </address>
 
 
-    </div>
+  </div>
 </header>
 
 <main id="main-content">
-    <!-- Profile Section -->
-    <section id="about" aria-labelledby="about-heading">
-        <div class="container editorial-grid">
-            <h2 id="about-heading">About me</h2>
-            <div class="editorial-body">
-                <p>
-                    Hi, I’m Dmytro. I write C# and love figuring out how things work under the hood. Sometimes that
-                    means looking at the machine code the .NET runtime generates. Other times it means following a
-                    single transaction through several services to see where it gets stuck.
-                </p>
-                <p>
-                    Why does a job that runs in minutes on my machine take hours in production? I like the detective
-                    work, especially when the fix turns out to be a small change in how the code reads or moves data.
-                </p>
-                <p>
-                    I share projects and experiments on <a href="https://github.com/dskryzhevskyi" class="inline-link"
-                                                           rel="me noopener noreferrer">GitHub</a> and write about what
-                    I learn on <a href="https://skrz.pro" class="inline-link" rel="me noopener noreferrer">my blog</a>.
-                </p>
-            </div>
-        </div>
-    </section>
+  <!-- Profile Section -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container editorial-grid">
+      <h2 id="about-heading">About me</h2>
+      <div class="editorial-body">
+        <p>
+          I’m Dmytro, a C# and <a href="https://learn.microsoft.com/dotnet/" class="inline-link"
+                                  target="_blank" rel="noopener">.NET</a> engineer. I tend to notice first
+          where a system’s data model stops matching reality, which assumptions break under real load, and
+          where the cost of a small change starts spreading across unrelated modules.
+        </p>
+        <p>
+          In large codebases (hundreds of contributors, tens of thousands of C# files, millions of lines of
+          code, and heterogeneous cross-platform architectures), generated code leaves those boundaries
+          unexamined. Keeping the system predictable depends on holding the lines between components and
+          checking how data actually moves from storage to runtime.
+        </p>
+        <p>
+          I publish experiments on <a href="https://github.com/dskryzhevskyi" class="inline-link"
+                                      rel="me noopener noreferrer">GitHub</a> and write technical notes on
+          <a href="https://skrz.pro" class="inline-link" rel="me noopener noreferrer">my blog</a>.
+        </p>
+      </div>
+    </div>
+  </section>
 
-    <!-- Core Expertise Section -->
-    <section id="focus" aria-labelledby="focus-heading">
-        <div class="container editorial-grid">
-            <h2 id="focus-heading">What I work on</h2>
-            <div class="editorial-body focus-list">
-                <article class="focus-item">
-                    <h3>Backend development and modernization</h3>
-                    <p>
-                        I build distributed systems in C# and ASP.NET Core. I also help teams move desktop applications
-                        and services from .NET Framework to modern .NET. I often start by separating the business rules
-                        from the code that reads and writes data. That gives us a way to test each change while people
-                        keep using the application.
-                    </p>
-                </article>
+  <!-- Core Expertise Section -->
+  <section id="focus" aria-labelledby="focus-heading">
+    <div class="container editorial-grid">
+      <h2 id="focus-heading">What I work on</h2>
+      <div class="editorial-body focus-list">
+        <article class="focus-item">
+          <h3>Systems and modernization</h3>
+          <p>
+            Across distributed .NET and <a href="https://react.dev/" class="inline-link" target="_blank"
+                                           rel="noopener">React</a> applications hosted on <a
+                  href="https://learn.microsoft.com/azure/" class="inline-link" target="_blank"
+                  rel="noopener">Azure</a>, moving away from <a
+                  href="https://learn.microsoft.com/dotnet/framework/" class="inline-link" target="_blank"
+                  rel="noopener">.NET Framework</a> rarely happens in one cutover. The hard part is letting
+            old and new paths coexist while traffic stays live, with clear rollback points and changes
+            that stay verifiable.
+          </p>
+        </article>
 
-                <article class="focus-item">
-                    <h3>ETL pipelines and API integrations</h3>
-                    <p>
-                        I build ETL pipelines that move data between online stores, accounting software, and ERP
-                        systems. Some use REST APIs with OAuth 2.0. Others still exchange files over FTP or FTPS or talk
-                        to SOAP services through WCF. What if an API accepts an invoice but the connection drops before
-                        we get a response? We need a way to pick up where we left off without recording the invoice
-                        twice.
-                    </p>
-                </article>
+        <article class="focus-item">
+          <h3>Data pipelines and integrations</h3>
+          <p>
+            When storefronts, accounting systems, and ERP platforms exchange data over REST APIs with <a
+                  href="https://oauth.net/2/" class="inline-link" target="_blank" rel="noopener">OAuth 2.0</a>
+            and event-driven messaging, the real cost sits in partial failures, schema drift, and manual
+            reconciliation. I work to keep inventory, pricing, and order syncs consistent so dropped
+            connections do not turn into missing or duplicated records.
+          </p>
+        </article>
 
-                <article class="focus-item">
-                    <h3>Performance and concurrency</h3>
-                    <p>
-                        I tune queries in SQL Server and MySQL and investigate how .NET applications use memory and
-                        handle concurrent work. On one project, I used the Task Parallel Library to cut the time a daily
-                        data processing job took from 24 hours to 2 hours. That gave us time to rerun it the same day if
-                        we needed to.
-                    </p>
-                </article>
-            </div>
-        </div>
-    </section>
+        <article class="focus-item">
+          <h3>Performance, cloud, and delivery</h3>
+          <p>
+            Query tuning in <a href="https://learn.microsoft.com/sql/sql-server/" class="inline-link"
+                               target="_blank" rel="noopener">SQL Server</a>, <a
+                  href="https://dev.mysql.com/doc/" class="inline-link" target="_blank"
+                  rel="noopener">MySQL</a>, and <a href="https://www.postgresql.org/docs/"
+                                                   class="inline-link" target="_blank"
+                                                   rel="noopener">PostgreSQL</a>, along with memory and
+            concurrency profiling in .NET, matters most when it changes operational windows. On <a
+                  href="https://learn.microsoft.com/azure/" class="inline-link" target="_blank"
+                  rel="noopener">Azure</a> deployments with automated CI/CD, releases stay repeatable; on one
+            daily batch job, parallelization cut runtime from 24 hours to 2 hours, opening room for
+            same-day reruns.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <!-- Engineering Principles Section -->
-    <section id="philosophy" aria-labelledby="philosophy-heading">
-        <div class="container editorial-grid">
-            <h2 id="philosophy-heading">How I work</h2>
-            <div class="editorial-body">
-                <ul class="principles-list" role="list">
-                    <li>
-                        <strong>I start with the people who use the software.</strong> If a report takes an hour to run,
-                        I want to know who’s waiting for it and what they need to do next.
-                    </li>
-                    <li>
-                        <strong>I measure before I change things.</strong> I look at query plans, I/O, and memory
-                        allocations, then run the same workload again to see what improved.
-                    </li>
-                    <li>
-                        <strong>I write for the next person who has to debug the code.</strong> I want them to be able
-                        to trace a request, see where the data changes, and reproduce the problem with a test.
-                    </li>
-                    <li>
-                        <strong>I talk through the trade-offs.</strong> When there’s more than one way forward, I
-                        explain what each option would take, where the risks are, and which one I’d choose.
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </section>
+  <!-- Engineering Principles Section -->
+  <section id="philosophy" aria-labelledby="philosophy-heading">
+    <div class="container editorial-grid">
+      <h2 id="philosophy-heading">How I work</h2>
+      <div class="editorial-body">
+        <ul class="principles-list" role="list">
+          <li>
+            <strong>Dependencies first, changes second.</strong> Before touching code, I map what depends
+            on what and narrow the blast radius where a failure would be expensive.
+          </li>
+          <li>
+            <strong>Measured effects over guesses.</strong> I inspect query plans, I/O, and memory
+            allocations, then rerun the same workload to confirm the system actually shifted.
+          </li>
+          <li>
+            <strong>Decisions that outlast the sprint.</strong> Requests stay traceable, state transitions
+            stay readable, and the reasoning behind a choice lives in tests and artifacts rather than in
+            someone’s head.
+          </li>
+          <li>
+            <strong>Explicit trade-offs.</strong> When several paths are open, I put cost, risk, and
+            reversibility side by side so the team can decide with open eyes.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </main>
 
 <!-- Minimal Editorial Colophon -->
 <footer class="site-footer">
-    <div class="container footer-inner">
-        <p class="footer-copy">© 2026 Dmytro Skryzhevskyi · Have a project or a role in mind?</p>
-        <a href="mailto:dskrizhewsky@gmail.com" class="footer-link">dskrizhewsky@gmail.com</a>
-    </div>
+  <div class="container footer-inner">
+    <p class="footer-copy">© 2026 Dmytro Skryzhevskyi · Have a project or a role in mind?</p>
+    <a href="mailto:dskrizhewsky@gmail.com" class="footer-link">dskrizhewsky@gmail.com</a>
+  </div>
 </footer>
 </body>
 </html>
